@@ -1,0 +1,125 @@
+html, body { min-height: 100vh; margin: 0; }
+body{
+    background-image: url("./wood-landscape-nature-1034887.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    padding-bottom: 120px; 
+}
+
+h1{
+    border-left-style: solid;
+    border-left-width: 15px ;
+    border-left-color: #506646;
+    height: 80px;
+    line-height: 80px;
+    text-align: left;
+    padding-left: 12px;
+    letter-spacing: 20px;
+    text-shadow: 0 0 3px #502323c0;
+    font-family: Copperplate, Papyrus, fantasy;
+    font-size: 40px;
+    margin: 0;
+    
+}
+
+.addbar{
+    position: fixed;
+    display: flex;
+    align-items: center;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    gap: 12px;
+    min-height: 80px;
+    padding: 16px clamp(16px, 4vw, 32px);
+    font-size: 16px;                
+    color: #0f172a;
+    box-sizing: border-box;
+    
+}
+
+.addbar input[type="text"]{
+    flex: 1;
+    font-size: 18px;                 
+    line-height: 1.3;
+    padding: 14px 16px;             
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    width: 100%;                     
+    min-width: 0;                     
+}
+
+.addbar button{
+    border-radius: 10px;
+    font-size: 16px;
+    padding: 12px 18px;
+    border: 1px solid #cbd5e1;
+    cursor: pointer;
+}
+
+
+
+#todo-list {
+  list-style: none;
+  margin: 80px 12px 120px; 
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.task {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.8);
+  backdrop-filter: blur(4px); 
+  font-family: Copperplate, Papyrus, fantasy;
+}
+
+.task.done.txt {
+  text-decoration: line-through;
+  opacity: 0.7;
+}
+
+.remove {
+  border: none;
+  background: transparent;
+  font-size: 20px;
+  cursor: pointer;
+  line-height: 1;
+}
+.remove:hover { transform: scale(1.1); }
+
+
+#todoBadge {
+  position: fixed;
+  top: 10px;
+  right: 10px;          
+  background: #222;
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 999px;
+  font: 600 14px/1.1 system-ui, Arial, sans-serif;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  gap: 8px;             
+}
+
+#todoBadge .label {
+  opacity: 0.9;
+}
+
+#todoBadge #badgeCount {
+  display: inline-block;
+  min-width: 1.8em;     
+  text-align: center;
+  background: rgba(255,255,255,0.12);
+  padding: 2px 6px;
+  border-radius: 999px;
+}

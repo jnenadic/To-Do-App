@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang = "eng">
+<head>
+<title>TO-DO LIST</title>
+<link rel = "stylesheet" href = "main.css">
+</head>
+<body>
+
+<div id="todoBadge" aria-live="polite" title="Unfinished tasks">
+  <span class="label">Unfinished tasks</span>
+  <span id="badgeCount">0</span>
+</div>
+
+<h1>TO DO LIST</h1>
+
+<ul id = "todo-list"></ul>
+
+
+<form class = "addbar" id = "barForm" autocomplete="off">
+    <label for = "newTask" ></label>
+    <input type = "text" id = "newTask" placeholder="New Task..." >
+    <button type = "submit" id = "addBtn" disabled>Add new task</button>
+    <button type = "button" id = "clearBtn" disabled> Clear All</button>
+</form>
+
+<script src = "script.js"></script>
+</body>
+</html>
